@@ -268,3 +268,6 @@ function PetGame() {
     </main>
   );
 }
+ReactDOM.createRoot(
+  document.getElementById("root")!
+).render(<PetGame />);
