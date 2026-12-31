@@ -61,7 +61,7 @@ enum PetMood {
   HUNGRY,
 }
 
-export const STAT_DECAY_RATES = {
+const STAT_DECAY_RATES = {
   hunger: 10,
   happiness: 5,
   energy: 5,
@@ -69,7 +69,7 @@ export const STAT_DECAY_RATES = {
 
 const UPDATE_INTERVAL = 30 * 1000; // 30 seconds
 
-export function calculatePetMood(pt: Pet): PetMood {
+function calculatePetMood(pt: Pet): PetMood {
   const { hunger, happiness, energy } = pt;
 
   if (hunger > 70) return PetMood.HUNGRY;
@@ -164,7 +164,7 @@ function usePet({ isGameStarted }: usePetProps) {
   };
 }
 
-export function PetGame() {
+function PetGame() {
   const [isGameStarted, setGameStarted] = useState(false);
 
   let { pet, doAction, setName } = usePet({
