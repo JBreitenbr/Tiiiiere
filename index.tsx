@@ -252,7 +252,7 @@ function PetGame() {
               pattern="[A-Za-z0-9]{1,20}"
             />
 
-            <button id="set-name-btn" onClick={startGame}>
+            <button id="set-name-btn" onClick={startGame} type="button">
               Start Game
             </button>
           </form>
